@@ -49,7 +49,7 @@ export function Welcome({ onLoaded }: Props) {
         </h1>
         <p className="welcome__lead">
           Import a CSV export from{' '}
-          <a href="https://www.mountainproject.com/user/ticks" target="_blank" rel="noreferrer">
+          <a href="https://www.mountainproject.com" target="_blank" rel="noreferrer">
             mountainproject.com
           </a>{' '}
           to get started.
